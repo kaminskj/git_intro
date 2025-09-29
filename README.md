@@ -1,1 +1,2 @@
 Jonathan Kaminski
+kaminskj@oregonstate.edu
